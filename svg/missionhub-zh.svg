@@ -17,9 +17,11 @@
   <path transform="translate(889 805) scale(.975 .90) rotate(-3 105 100) skewX(-9)" d="M4 83L58 75 M37 26L37 152 M8 167L67 138 M135 0L151 15 M102 60Q157 59 219 48 M131 63Q127 151 78 198 M133 107L203 101Q208 221 151 188"/>
 </g>
 </defs>
+<g transform="translate(0 25)">
 <use href="#name" stroke="#080609" stroke-width="109" y="12"/>
 <use href="#name" stroke="#f31922" stroke-width="94" y="8"/>
 <use href="#name" stroke="#080609" stroke-width="76" y="6"/>
 <use href="#name" stroke="#d8d4d6" stroke-width="35" y="9"/>
 <use href="#name" stroke="#ffffff" stroke-width="34" y="0"/>
+</g>
 </svg>
