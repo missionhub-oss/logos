@@ -15,6 +15,7 @@
 | 预览 | 版本 | 适用场景 | PNG | SVG |
 | :---: | --- | --- | --- | --- |
 | <img src="png/missionhub.png" width="96" alt="MissionHub 完整标志"> | 完整标志 | 项目首页、演讲封面、海报 | [1254 × 1254](png/missionhub.png) | [下载](svg/missionhub.svg) |
+| <img src="png/missionhub-zh.png" width="96" alt="使命工坊中文标志"> | 使命工坊 | 中文项目首页、演讲封面、海报 | [1254 × 1254](png/missionhub-zh.png) | [下载](svg/missionhub-zh.svg) |
 | <img src="png/mark.png" width="96" alt="彩色 MH"> | 彩色 MH | 组织头像、应用图标 | [1024 × 1024](png/mark.png) | [下载](svg/mark.svg) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="svg/white.svg"><img src="svg/black.svg" width="96" alt="单色 MH，随主题切换"></picture> | 单色 MH | 浅色背景用黑色，深色背景用白色 | [黑色](png/black.png) · [白色](png/white.png) | [黑色](svg/black.svg) · [白色](svg/white.svg) |
 
